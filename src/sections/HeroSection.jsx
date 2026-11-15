@@ -296,15 +296,17 @@ export function HeroSection({ t }) {
         className="animate-lang-content mt-8 flex w-full max-w-xs flex-col gap-3 sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center"
         style={{ animationDelay: '0.65s' }}
       >
-        <button
-          onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
+        <a
+          href="https://store.barzzly.com"
+          target="_blank"
+          rel="noopener noreferrer"
           className="hero-cta-button hero-cta-primary magnetic inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-sm font-mono font-semibold
             bg-text text-bg hover:bg-text/90 transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]
             shadow-[0_4px_20px_rgba(255,255,255,0.08)]"
         >
           <span className="relative z-10">{t.ctaProjects}</span>
           <ArrowRight className="hero-cta-icon relative z-10 w-4 h-4" />
-        </button>
+        </a>
         <button
           onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
           className="hero-cta-button hero-cta-secondary magnetic inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-sm font-mono font-semibold

@@ -22,7 +22,7 @@
         { label: "FRIENDLY", value: "SERVICE" },
         { label: "DETAIL", value: "ORIENTED" }
       ],
-      ctaProjects: "Explore Projects",
+      ctaProjects: "Visit Webstore",
       ctaContact: "Start a Conversation"
     },
     about: {
@@ -295,7 +295,7 @@
         { label: "FRIENDLY", value: "SERVICE" },
         { label: "DETAIL", value: "RAPI" }
       ],
-      ctaProjects: "Lihat Proyek",
+      ctaProjects: "Kunjungi Webstore",
       ctaContact: "Mulai Diskusi"
     },
     about: {
