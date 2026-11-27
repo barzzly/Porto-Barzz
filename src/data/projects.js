@@ -8,6 +8,7 @@ import prefixRankImage from '../assets/images/prefixrank.webp'
 import megConverterImage from '../assets/images/megconverter.webp'
 import webStoreImage from '../assets/images/webstore.webp'
 import webPortoImage from '../assets/images/webporto.webp'
+import webStoreBarzzlyImage from '../assets/images/webstorebarzzly.webp'
 
 export const projects = [
   {
@@ -113,5 +114,14 @@ export const websites = [
     image: webPortoImage,
     tags: ["Portfolio", "React", "Tailwind CSS", "Vite"],
     url: "https://barzzly.com/"
+  },
+  {
+    id: 3,
+    title: "Web Store BarzzLy",
+    role: "Developer",
+    description: "Web store resmi BarzzLy untuk jasa develop server Minecraft. Pilih paket setup server, konfigurasi plugin, optimalisasi, hingga maintenance, lalu pesan langsung secara online.",
+    image: webStoreBarzzlyImage,
+    tags: ["Website", "Store", "Jasa", "Server Dev"],
+    url: "https://store.barzzly.com/"
   }
 ]

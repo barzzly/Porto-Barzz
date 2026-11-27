@@ -128,6 +128,12 @@
           title: "BarzzLy Portfolio",
           role: "Developer",
           description: "BarzzLy's portfolio website uses a simple design to showcase projects, tools, and Minecraft server development expertise. Information is clear and concise, without unnecessary elements."
+        },
+        {
+          id: 3,
+          title: "BarzzLy Web Store",
+          role: "Developer",
+          description: "BarzzLy's official web store for Minecraft server development services. Pick a package for server setup, plugin configuration, optimization, or maintenance, then order it online."
         }
       ]
     },
@@ -240,6 +246,31 @@
           name: "Leotra",
           project: "Owner Jawa Camp",
           text: "Very safe and trustworthy. If you need optimization, bug fixes, or a server setup to make your server more interesting, contact Barzz."
+        },
+        {
+          name: "Vacation",
+          project: "Havoc HC",
+          text: "Even though the price is fairly cheap, the result is really satisfying, especially since I love that pixel art style."
+        },
+        {
+          name: "Noctyra Network",
+          project: "Owner Noctyra Network",
+          text: "Thank you dev BarzzLy. Great service, fast response, and the work was done exactly as requested."
+        },
+        {
+          name: "Luminous",
+          project: "Owner Luminous Network",
+          text: "Friendly person, and the work was finished quickly. Great job, recommended."
+        },
+        {
+          name: "Green",
+          project: "Owner Sera MC",
+          text: "Overall it was quite good. The service and quality were satisfying. Hopefully it can be maintained and improved even further."
+        },
+        {
+          name: "Nebaa",
+          project: "Owner Maomao",
+          text: "Friendly and hardworking."
         }
       ]
     },
@@ -401,6 +432,12 @@
           title: "Portfolio BarzzLy",
           role: "Developer",
           description: "Website portofolio BarzzLy dengan desain sederhana yang menampilkan proyek, tools, dan keahlian pengembangan server Minecraft. Informasi disajikan jelas dan padat, tanpa elemen yang tidak perlu."
+        },
+        {
+          id: 3,
+          title: "Web Store BarzzLy",
+          role: "Developer",
+          description: "Web store resmi BarzzLy untuk jasa develop server Minecraft. Pilih paket setup server, konfigurasi plugin, optimalisasi, hingga maintenance, lalu pesan langsung secara online."
         }
       ]
     },
@@ -513,6 +550,31 @@
           name: "Leotra",
           project: "Owner Jawa Camp",
           text: "aman banget ges dan terpercaya kalau mau order jasa optimisasi entah bug dan setup server biar server tambah menarik bisa hubungan ke barzz ajah"
+        },
+        {
+          name: "Vacation",
+          project: "Havoc HC",
+          text: "Walaupun harganya terbilang murah tapi hasilnya memuaskan banget apalagi gw suka art pixel gitu."
+        },
+        {
+          name: "Noctyra Network",
+          project: "Owner Noctyra Network",
+          text: "Terimakasih dev barzzly, pelayanan sangat baik dan fast respon, dan proses di kerjakan sesuai request."
+        },
+        {
+          name: "Luminous",
+          project: "Owner Luminous Network",
+          text: "Orangnya ramah, pengerjaannya cepat kelar. Mantap, recommended."
+        },
+        {
+          name: "Green",
+          project: "Owner Sera MC",
+          text: "Secara keseluruhan sudah cukup baik. Pelayanan dan kualitasnya memuaskan. Semoga ke depannya bisa terus dipertahankan dan ditingkatkan menjadi lebih baik lagi."
+        },
+        {
+          name: "Nebaa",
+          project: "Owner Maomao",
+          text: "Kerjanya ramah dan kerja keras."
         }
       ]
     },

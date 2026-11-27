@@ -233,6 +233,8 @@ export function ProjectsSection({ t }) {
       <div className={`grid grid-cols-1 sm:grid-cols-2 ${
         activeTab === 'website' && websites.length <= 2
           ? 'lg:grid-cols-2 max-w-3xl'
+          : activeTab === 'website' && websites.length === 3
+          ? 'lg:grid-cols-3 max-w-5xl'
           : 'lg:grid-cols-4'
       } gap-8 items-stretch mx-auto`}>
         {(activeTab === 'tools' ? tools : activeTab === 'website' ? websites : projects).map((project, index, activeList) => {

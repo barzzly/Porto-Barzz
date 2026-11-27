@@ -18,6 +18,7 @@ const PLAN = {
   'megconverter.webp': { width: 760, quality: 74 },
   'webstore.webp':     { width: 760, quality: 74 },
   'webporto.webp':     { width: 760, quality: 74 },
+  'webstorebarzzly.webp': { width: 760, quality: 74 },
   'renderskin.webp': { width: 960, quality: 72 },
 }
 
